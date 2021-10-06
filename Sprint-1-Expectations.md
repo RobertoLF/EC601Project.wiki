@@ -1,7 +1,7 @@
-## Define your product mission
+## Product Mission
 
 
-Product will use machine learning to
+Product will sort cryptocurrencies based on their market efficiency metric and predict the future prices on the most inefficient cryptos using machine learning.
 
 
 
@@ -13,9 +13,16 @@ Product will use machine learning to
 
 
 
-## Define MVP and MVP user stories
+## MVP 
+
+Sort 5 hand-picked cryptocurrencies by their market efficiency, choose the single most inefficient, and apply machine learning to that single one and predict future price in short term (one day, one week?)
 
 
+
+
+## MVP User Stories
+
+As an investor, I want a product
 
 
 

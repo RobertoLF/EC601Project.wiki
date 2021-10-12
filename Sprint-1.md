@@ -8,7 +8,7 @@ Product will sort cryptocurrencies based on their market efficiency metric and p
 
 # Comprehensive literature review (build on project 1)
 
-Short Term bitcoin market prediction via machine learning
+## Short Term bitcoin market prediction via machine learning
 
 Abstract/Introduction
 

@@ -67,7 +67,11 @@ Sort 5 hand-picked cryptocurrencies by their market efficiency, choose the singl
 
 # MVP User Stories
 
-As an investor, I want a product
+As an investor, I want to make a lot of money.
+As an investor, I want to minimize broker fees and transaction fees.
+As an investor, I want to minimize the number of trades I need to make to minimize the work needed to make money.
+As an investor, I want a product that shows me results in a nice format.
+As an investor, I want a product that gives 
 
 
 

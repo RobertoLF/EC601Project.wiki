@@ -73,9 +73,12 @@ As an investor, I want a product
 
 # Technologies to evaluate and reason for choosing them
 
-
+* Blockchain.com
+* Binance API
+* CryptoCompare
+* Reddit API
+* Twitter API
 
 
 
 # Setup of development environment
-> 

@@ -1,4 +1,4 @@
-## Product Mission
+# Product Mission
 
 
 Product will sort cryptocurrencies based on their market efficiency metric and predict the future prices on the most inefficient cryptos using machine learning.
@@ -6,30 +6,76 @@ Product will sort cryptocurrencies based on their market efficiency metric and p
 
 
 
-## Comprehensive literature review (build on project 1)
+# Comprehensive literature review (build on project 1)
+
+Short Term bitcoin market prediction via machine learning
+
+Abstract/Introduction
+
+***
+
+* Analyzes the predictability of bitcoin market for 1-min, 5-min, 15-min, and 1-hr timeframes. Various machine learning models were tested, but ultimately gradient boosting classifiers and recurrent neural networks were best at predicting prices.
+* While able to achieve positive returns before transaction costs, when factoring in transaction costs due to the short term trading the net return was negative.
+* Machine learning has been done more in equities and bond markets, but not so much crypto.
+* Historically, most predictive studies only focused on technical features such as historic prices.
+* Longer time horizons tend to be more accurate
+* Bitcoin market has become increasingly more efficient over the years
+
+Methodology
+
+***
+
+* Main categories for return-predictive features for this study
+* Technical: bitcoin returns
+* Blockchain-based:# of bitcoin transactions
+* sentiment/interest-based: # of related tweets, twitter sentiment with google NLP. 
+* Asset-based: World returns, SP500, VIX, Gold, EUR/USD
+* Types of models that were tested: Logistic Regression (LR), Feedforward neural network (FNN), Long short-term memory (LSTM), Gated recurrent Unit (GRU), Random Forest, Gradient Boosting Classifier, Ensemble Model (combination of all)
+* Data pulled from Bloomberg, Twitter, and Blockchain.com
+* Python 3.7 used with pandas and numpy
+
+
+Results
+
+***
+
+* All models provided a predictive accuracy between 50% and 57%, with LSTM and GBC being the most accurate.
+* Accuracy of only slightly above 50% means bitcoin predictability is somewhat limited.
+* Most important feature is bitcoin return data (technical), especially at shorter time frames. So for longer time frames transaction volume and twitter information is more important.
+* While the >50% accuracy produced positive trading returns (before transaction costs), the transaction cost compounds quickly due to the high frequency of trades. Resulting in negative returns.
+
+Questions/Takeaway:
+
+***
+
+* How will our project differ from this study?
+* Maybe a focus on longer term trading (days, weeks) vs (minutes, hours) will minimize transaction costs.
+* Bitcoin is considered an efficient market due to its popularity, our goal is to focus specifically on inefficient markets (i.e less popular cryptocurrencies)
+* What other sentiment/internet sources can be used to gauge interest in an asset? Reddit? Stocktwits?
+* If the barrier of transaction costs can not be overcome, can machine learning be applied to other assets? Stocks? Bonds?
 
 
 
 
 
-
-## MVP 
+# MVP 
 
 Sort 5 hand-picked cryptocurrencies by their market efficiency, choose the single most inefficient, and apply machine learning to that single one and predict future price in short term (one day, one week?)
 
 
 
 
-## MVP User Stories
+# MVP User Stories
 
 As an investor, I want a product
 
 
 
-## Technologies to evaluate and reason for choosing them
+# Technologies to evaluate and reason for choosing them
 
 
 
 
 
-## Setup of development environment
+# Setup of development environment
+> 

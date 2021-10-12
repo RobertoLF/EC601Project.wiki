@@ -64,6 +64,7 @@ Questions/Takeaway:
 * As an investor, I want to minimize the number of trades I need to make to minimize the work needed to make money.
 * As an investor, I want a product that shows me results in a nice format.
 * As an investor, I want an automated trading platform.
+* As an investor, I want the ability to select my timeframe for trading (hours, days, weeks)
 
 
 # MVP 

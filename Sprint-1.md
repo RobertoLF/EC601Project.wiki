@@ -55,23 +55,26 @@ Questions/Takeaway:
 * If the barrier of transaction costs can not be overcome, can machine learning be applied to other assets? Stocks? Bonds?
 
 
+# MVP User Stories
 
+* As an investor, I want a product that quickly predicts the price of any crypto of my choosing (within a few minutes at most)
+* As an investor, I want returns greater than the market average (~8% - 10%).
+* As an investor, I want to analyze the market efficiency of any crypto of my choosing. 
+* As an investor, I want to minimize broker fees and transaction fees.
+* As an investor, I want to minimize the number of trades I need to make to minimize the work needed to make money.
+* As an investor, I want a product that shows me results in a nice format.
+* As an investor, I wanted an automated trading platform.
 
 
 # MVP 
 
-Sort 5 hand-picked cryptocurrencies by their market efficiency, choose the single most inefficient, and apply machine learning to that single one and predict future price in short term (one day, one week?)
+Sort 5 hand-picked cryptocurrencies by their market efficiency, choose the single most inefficient, and apply machine learning to that single one and predict future price in short term (few hours, one day, one week?)
 
 
 
 
-# MVP User Stories
 
-As an investor, I want to make a lot of money.
-As an investor, I want to minimize broker fees and transaction fees.
-As an investor, I want to minimize the number of trades I need to make to minimize the work needed to make money.
-As an investor, I want a product that shows me results in a nice format.
-As an investor, I want a product that gives 
+
 
 
 

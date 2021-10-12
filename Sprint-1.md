@@ -89,4 +89,9 @@ Sort 5 hand-picked cryptocurrencies by their market efficiency, choose the singl
 
 
 
-# Setup of development environment
+# Setup of Development Environment
+Python 3.7
+
+
+
+# Sprint 2 Goals

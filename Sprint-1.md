@@ -1,16 +1,14 @@
 # Product Mission
 
+To sort cryptocurrencies based on their market efficiency metric and predict the future prices on the most inefficient cryptos using machine learning.
 
-Product will sort cryptocurrencies based on their market efficiency metric and predict the future prices on the most inefficient cryptos using machine learning.
-
-
-
+To generate positive investment returns by automating the trading of various different cryptocurrencies. 
 
 # Comprehensive Literature Review
 
 ## Short Term bitcoin market prediction via machine learning
 
-Abstract/Introduction
+Introduction
 
 ***
 
@@ -18,8 +16,8 @@ Abstract/Introduction
 * While able to achieve positive returns before transaction costs, when factoring in transaction costs due to the short term trading the net return was negative.
 * Machine learning has been done more in equities and bond markets, but not so much crypto.
 * Historically, most predictive studies only focused on technical features such as historic prices.
-* Longer time horizons tend to be more accurate
-* Bitcoin market has become increasingly more efficient over the years
+* Longer time horizons tend to be more accurate.
+* Bitcoin market has become increasingly more efficient over the years.
 
 Methodology
 
@@ -54,6 +52,35 @@ Questions/Takeaway:
 * What other sentiment/internet sources can be used to gauge interest in an asset? Reddit? Stocktwits?
 * If the barrier of transaction costs can not be overcome, can machine learning be applied to other assets? Stocks? Bonds?
 
+## A simple but powerful measure of market efficiency
+
+***
+
+Introduction
+
+***
+
+*Derives a measure to quantify the level of market efficiency (AMIM) and provides an analysis of its theoretical properties.
+*AMIM facilitates a simple comparison of the efficiency levels for different assets over different time periods.
+*AMIM shows significant time variation, and reflects major economic events, such as the financial crisis of 2008–09.
+
+***
+
+Methodology
+
+***
+
+* The first step is to estimate the auto-correlation coefficients in the return time series through standard regression methods, and then standardize them. 
+*The second steps is to derive a raw measure of the market inefficiency magnitude (MIM), using the previously estimated values. 
+*The third step derives the confidence interval under the null hypothesis of efficient markets for MIM.
+*In the final step, we adjust MIM with its confidence interval to derive our measure AMIM.
+
+***
+
+Results
+
+*AMIM 
+
 
 # MVP User Stories
 
@@ -66,17 +93,9 @@ Questions/Takeaway:
 * As an investor, I want an automated trading platform.
 * As an investor, I want the ability to select my timeframe for trading (hours, days, weeks)
 
-
 # MVP 
 
 Sort 5 hand-picked cryptocurrencies by their market efficiency, choose the single most inefficient, and apply machine learning to that single one and predict future price in short term (few hours, one day, one week?)
-
-
-
-
-
-
-
 
 
 # Technologies to evaluate and reason for choosing them

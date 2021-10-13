@@ -55,9 +55,9 @@
 
 ***
 
-*Derives a measure to quantify the level of market efficiency (AMIM) and provides an analysis of its theoretical properties.
-*AMIM facilitates a simple comparison of the efficiency levels for different assets over different time periods.
-*AMIM shows significant time variation, and reflects major economic events, such as the financial crisis of 2008–09.
+* Derives a measure to quantify the level of market efficiency (AMIM) and provides an analysis of its theoretical properties.
+* AMIM facilitates a simple comparison of the efficiency levels for different assets over different time periods.
+* AMIM shows significant time variation, and reflects major economic events, such as the financial crisis of 2008–09.
 
 ### Methodology
 

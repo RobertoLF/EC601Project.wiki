@@ -81,7 +81,7 @@
 * What are the least efficient markets in cryptocurrency?
 * Will machine learning have a higher degree of success for inefficient markets?
  
-# MVP User Stories
+# User Stories
 
 * As an investor, I want an automated trading platform so that I can make passive income.
 * As an investor, I want to minimize my risk while trading cryptocurrency so that I can avoid losses. 

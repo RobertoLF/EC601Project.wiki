@@ -1,7 +1,5 @@
 # Product Mission
 
-To sort cryptocurrencies based on their market efficiency metric and predict the future prices on the most inefficient cryptos using machine learning.
-
 To generate positive investment returns by automating the trading of various different cryptocurrencies. 
 
 # Comprehensive Literature Review
@@ -32,7 +30,6 @@ Methodology
 * Data pulled from Bloomberg, Twitter, and Blockchain.com
 * Python 3.7 used with pandas and numpy
 
-
 Results
 
 ***
@@ -54,8 +51,6 @@ Questions/Takeaway:
 
 ## A simple but powerful measure of market efficiency
 
-***
-
 Introduction
 
 ***
@@ -64,31 +59,32 @@ Introduction
 *AMIM facilitates a simple comparison of the efficiency levels for different assets over different time periods.
 *AMIM shows significant time variation, and reflects major economic events, such as the financial crisis of 2008–09.
 
-***
-
 Methodology
 
 ***
 
 * The first step is to estimate the auto-correlation coefficients in the return time series through standard regression methods, and then standardize them. 
-*The second steps is to derive a raw measure of the market inefficiency magnitude (MIM), using the previously estimated values. 
-*The third step derives the confidence interval under the null hypothesis of efficient markets for MIM.
-*In the final step, we adjust MIM with its confidence interval to derive our measure AMIM.
-
-***
+* The second steps is to derive a raw measure of the market inefficiency magnitude (MIM), using the previously estimated values. 
+* The third step derives the confidence interval under the null hypothesis of efficient markets for MIM.
+* In the final step, MIM is adjusted with its confidence interval to derive our measure AMIM.
 
 Results
 
-*AMIM 
+***
 
+* AMIM reflects major economic events in the US and Japanese economies. These empirical results show that market efficiency is not constant over time, assets, or regions, which agrees with the Adaptive Market Hypothesis.
 
+Questions
+
+***
+
+* What are the least efficient markets in cryptocurrency?
+* Will machine learning have a higher degree of success for inefficient markets?
+ 
 # MVP User Stories
 
-* As an investor, I want a product that quickly predicts the price of any crypto of my choosing (within a few minutes at most)
-* As an investor, I want returns greater than the market average (~8% - 10%).
+* As an investor, I want to minimize my risk while trading cryptocurrency so that I can avoid losses. 
 * As an investor, I want to analyze the market efficiency of any crypto of my choosing. 
-* As an investor, I want to minimize broker fees and transaction fees.
-* As an investor, I want to minimize the number of trades I need to make to minimize the work needed to make money.
 * As an investor, I want a product that shows me results in a nice format.
 * As an investor, I want an automated trading platform.
 * As an investor, I want the ability to select my timeframe for trading (hours, days, weeks)

@@ -1,12 +1,12 @@
 # Product Mission
 
-To generate positive investment returns by automating the trading of various different cryptocurrencies. 
+#### To generate positive investment returns by automating the trading of various different cryptocurrencies. 
 
 # Comprehensive Literature Review
 
 ## Short Term bitcoin market prediction via machine learning
 
-Introduction
+### Introduction
 
 ***
 
@@ -17,7 +17,7 @@ Introduction
 * Longer time horizons tend to be more accurate.
 * Bitcoin market has become increasingly more efficient over the years.
 
-Methodology
+### Methodology
 
 ***
 
@@ -30,7 +30,7 @@ Methodology
 * Data pulled from Bloomberg, Twitter, and Blockchain.com
 * Python 3.7 used with pandas and numpy
 
-Results
+### Results
 
 ***
 
@@ -39,7 +39,7 @@ Results
 * Most important feature is bitcoin return data (technical), especially at shorter time frames. So for longer time frames transaction volume and twitter information is more important.
 * While the >50% accuracy produced positive trading returns (before transaction costs), the transaction cost compounds quickly due to the high frequency of trades. Resulting in negative returns.
 
-Questions/Takeaway:
+### Questions/Takeaway:
 
 ***
 
@@ -51,7 +51,7 @@ Questions/Takeaway:
 
 ## A simple but powerful measure of market efficiency
 
-Introduction
+### Introduction
 
 ***
 
@@ -59,7 +59,7 @@ Introduction
 *AMIM facilitates a simple comparison of the efficiency levels for different assets over different time periods.
 *AMIM shows significant time variation, and reflects major economic events, such as the financial crisis of 2008–09.
 
-Methodology
+### Methodology
 
 ***
 
@@ -68,13 +68,13 @@ Methodology
 * The third step derives the confidence interval under the null hypothesis of efficient markets for MIM.
 * In the final step, MIM is adjusted with its confidence interval to derive our measure AMIM.
 
-Results
+### Results
 
 ***
 
 * AMIM reflects major economic events in the US and Japanese economies. These empirical results show that market efficiency is not constant over time, assets, or regions, which agrees with the Adaptive Market Hypothesis.
 
-Questions
+### Questions
 
 ***
 
@@ -83,30 +83,30 @@ Questions
  
 # MVP User Stories
 
+* As an investor, I want an automated trading platform so that I can make passive income.
 * As an investor, I want to minimize my risk while trading cryptocurrency so that I can avoid losses. 
-* As an investor, I want to analyze the market efficiency of any crypto of my choosing. 
-* As an investor, I want a product that shows me results in a nice format.
-* As an investor, I want an automated trading platform.
-* As an investor, I want the ability to select my timeframe for trading (hours, days, weeks)
+* As an investor, I want to analyze the market efficiency of any crypto of my choosing so that I can make better informed trading decisions. 
+* As an investor, I want the ability to change the level of risk in my investments so that I can adjust my trading strategy.
 
 # MVP 
 
-Sort 5 hand-picked cryptocurrencies by their market efficiency, choose the single most inefficient, and apply machine learning to that single one and predict future price in short term (few hours, one day, one week?)
-
+#### Sort 5 different cryptocurrencies by their market efficiency, choose the single most inefficient market, and apply machine learning to that market to predict changes in price and execute trades accordingly. 
 
 # Technologies to evaluate and reason for choosing them
 
-* Blockchain.com
-* Binance API
-* CryptoCompare
-* Reddit API
+* Blockchain.com - Crypto trading platform. 
+* Binance API - API for crypto trading and retrieval of basic crypto indicators.  
+* CryptoCompare - API that provides a user-friendly way to obtain powerful technical cryptocurrency historical data.
+* Reddit API 
 * Twitter API
 
-
-
 # Setup of Development Environment
-Python 3.7
 
-
+* Language: Python 3.7 - For all the heavy lifting. 
+* Version Control: Github 
+* IDE: Spyder 4.2.1
 
 # Sprint 2 Goals
+* Have an understanding of the math used to calculate AMIM. 
+* Begin writing a program that can calculate AMIM. 
+

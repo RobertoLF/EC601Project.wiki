@@ -5,7 +5,7 @@
 
 # Historical Price Data Manipulation
 
-## Removing Trend and Seasonality from Time-Series
+## Removing Trend and Seasonality from Dataset
 
 ####
 

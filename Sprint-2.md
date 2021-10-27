@@ -6,7 +6,7 @@
 * Capability to automate trades (outside scope of project, but a nice feature to have if project is to be turned into  a real product in the future).
 
 
-### Results
+### Some Example Results
 
 ![](https://github.com/RobertoLF/EC601Project/blob/1f7134c7f7b2eee4d28bc609dcdf27d75de35191/Images/hourlyBTC_90days.png)
 

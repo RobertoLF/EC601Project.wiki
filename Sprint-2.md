@@ -6,6 +6,9 @@
 * Capability to automate trades (outside scope of project, but a nice feature to have if project is to be turned into  a real product in the future).
 
 
+### Results
+
+
 
 
 

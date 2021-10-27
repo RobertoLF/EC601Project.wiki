@@ -14,7 +14,11 @@
 
 # Decomposing Time Series
 
+### Benefits of Decomposing Time Series
 
+
+
+### Decomposing Process
 
 
 

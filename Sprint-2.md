@@ -8,7 +8,7 @@
 
 ### Results
 
-
+![](https://github.com/RobertoLF/EC601Project/blob/1f7134c7f7b2eee4d28bc609dcdf27d75de35191/Images/hourlyBTC_90days.png)
 
 
 

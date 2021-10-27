@@ -14,11 +14,15 @@
 
 # Decomposing Time Series
 
-### Benefits of Decomposing Time Series
-
+### Purpose of Decomposing Time Series
+* Decomposing is the process of splitting a time series into it's 4 fundamental components: Level, trend, seasonality, and residuals.
+* Decomposition is useful for better understanding the time series during analysis and for forecasting.
+* The residual component of the time series is used in the partial autocorrelation function to determine the order of the autoregressive model that is fit to the data set. This model will be used to calculate the inefficiency of a cryptocurrency.
+ 
 
 
 ### Decomposing Process
+
 
 
 

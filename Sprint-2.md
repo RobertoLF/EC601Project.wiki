@@ -23,9 +23,15 @@
 
 ### Decomposing Process
 * Statsmodels library: Python module that provides functions for the estimation of many different statistical models, as well as for conducting statistical tests, and statistical data exploration
-*
+* statsmodels.tsa.seasonal.seasonal_decompose is a useful function within the statsmodel library that decomposes a time series automatically.
+* Two types of decomposition: Additive vs Multiplicative. 
+  * General guideline is to use an additive model when the seasonal variation is relatively constant over time, and use a multiplicative model when the seasonal variation increases over time.
+  * Multiplicative model is initially chosen since as a crypto grows magnitude of price variations will also grow.
 
 
+
+### Result
+![](https://github.com/RobertoLF/EC601Project/blob/d6df984e0cf419400833e9f33d72c958b52e2f80/Images/BTC_decomposed.png)
 
 # Autocorrelation
 

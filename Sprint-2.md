@@ -22,7 +22,8 @@
 
 
 ### Decomposing Process
-
+* Statsmodels library: Python module that provides functions for the estimation of many different statistical models, as well as for conducting statistical tests, and statistical data exploration
+*
 
 
 

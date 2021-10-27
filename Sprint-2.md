@@ -9,7 +9,7 @@
 ### Some Example Results
 
 ![](https://github.com/RobertoLF/EC601Project/blob/1f7134c7f7b2eee4d28bc609dcdf27d75de35191/Images/hourlyBTC_90days.png)
-
+![](https://github.com/RobertoLF/EC601Project/blob/41b9ba853bed02e3113bddbacfb66c5d854a03bd/Images/hourlyDOGE_90days.png)
 
 
 # Decomposing Time Series

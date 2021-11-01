@@ -26,12 +26,20 @@
   * The seasonal_decompose() requires that either an additive or multiplicative model be specified as a parameter and we chose additive given that BTC prices are trending upwards.
 
 ### Result
-![](https://github.com/RobertoLF/EC601Project/blob/d6df984e0cf419400833e9f33d72c958b52e2f80/Images/BTC_decomposed.png)
+![](https://github.com/RobertoLF/EC601Project/blob/main/Images/90DayBTCHourlyHigh.png)
+![](https://github.com/RobertoLF/EC601Project/blob/main/Images/90DayBTCHourlyHighSeasonalEffect.png)
+![](https://github.com/RobertoLF/EC601Project/blob/main/Images/90DayBTCHourlyHighTrend.png)
+![](https://github.com/RobertoLF/EC601Project/blob/main/Images/90DayBTCHourlyHighResidual.png)
 
-# Autocorrelation
+# Autocorrelation Model
+We are using the ARIMA (AutoRegressive Integrated Moving Average) model from the statsmodel library. 
 
+This method allows us to fit our previously found residual series to an autoregressive process of the order of our choosing. To find the appropriate order for our model we first plotted the partial auto correlation function. A partial autocorrelation function is the amount of correlation between a variable and a lag of itself that is not explained by correlations at all lower-order-lags. 
 
- 
+The number of lags that represent most of the partial autocorrelation correlation that is statistically significant is an appropriate value for the order of the autocorrelation function. 
+
+![](https://github.com/RobertoLF/EC601Project/blob/main/Images/PACF.png)
+![](https://github.com/RobertoLF/EC601Project/blob/main/Images/Screen%20Shot%202021-11-01%20at%203.38.15%20PM.png)
 
 # Sprint 3 Objectives
 * Refine algorithm for decomposing dataset and calculating autoregressive coefficients.

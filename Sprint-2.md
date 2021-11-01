@@ -15,20 +15,15 @@
 # Decomposing Time Series
 
 ### Purpose of Decomposing Time Series
-* Decomposing is the process of splitting a time series into it's 4 fundamental components: Level, trend, seasonality, and residuals.
-* Decomposition is useful for better understanding the time series during analysis and for forecasting.
-* The residual component of the time series is used in the partial autocorrelation function to determine the order of the autoregressive model that is fit to the data set. This model will be used to calculate the inefficiency of a cryptocurrency.
- 
+* Decomposing is the process of splitting a time series into 3 separate components: trend, seasonality, and a residual series.
+* Decomposition of a time series and working with the residual series is required to determine the presence of short-term correlation.
 
-
-### Decomposing Process
-* Statsmodels library: Python module that provides functions for the estimation of many different statistical models, as well as for conducting statistical tests, and statistical data exploration
-* statsmodels.tsa.seasonal.seasonal_decompose is a useful function within the statsmodel library that decomposes a time series automatically.
-* Two types of decomposition: Additive vs Multiplicative. 
-  * General guideline is to use an additive model when the seasonal variation is relatively constant over time, and use a multiplicative model when the seasonal variation increases over time.
-  * Multiplicative model is initially chosen since as a crypto grows magnitude of price variations will also grow.
-
-
+### Decomposition Process
+* Statsmodels library: Python module that provides functions for the estimation of many different statistical models, as well as for conducting statistical tests, and statistical data exploration.
+* seasonal_decompose() is a useful method within the statsmodel library that helps us decompose the time series. 
+* A decomposed time series can be represented using either an additive or multiplicative model.  
+  * General guideline is to use an additive model when the seasonal variation is relatively constant over time, and use a multiplicative model when there is a trend present. 
+  * The seasonal_decompose() requires that either an additive or multiplicative model be specified as a parameter and we chose additive given that BTC prices are trending upwards.
 
 ### Result
 ![](https://github.com/RobertoLF/EC601Project/blob/d6df984e0cf419400833e9f33d72c958b52e2f80/Images/BTC_decomposed.png)

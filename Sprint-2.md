@@ -42,7 +42,7 @@ The number of lags that represent most of the partial autocorrelation correlatio
 ![](https://github.com/RobertoLF/EC601Project/blob/main/Images/Screen%20Shot%202021-11-01%20at%203.38.15%20PM.png)
 
 # Sprint 3 Objectives
-* Refine algorithm for decomposing dataset and calculating autoregressive coefficients.
+* Revisit methods of time series decomposition and compare results with other methods. 
 * Use autoregressive coefficients to calculate Adjusted Market Inefficiency Metric (AMIM) for Bitcoin
-* If time, begin creating machine learning model for predicting price of a cryptocurrency.
+* If time, begin implementing machine learning model for predicting price of a cryptocurrency.
 

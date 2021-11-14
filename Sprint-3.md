@@ -30,12 +30,12 @@ The downside to traditional RNNs is only recent information can reliably be used
 
 Below is a snapshot of the data output from the cryptoCompare API. The column definitions are as follows:
 * Time: Date of recording
-* High: Highest price at which the cryptocurrency traded on given day.
-* Low: Lowest price at which the cryptocurrency traded on given day.
-* Open: Price at the start of the trading day.
+* High: Highest price at which the cryptocurrency traded during time period.
+* Low: Lowest price at which the cryptocurrency traded during time period.
+* Open: Price at the start of the time period.
 * VolumeFrom: The number of crypto coins traded for US dollars.
-* VolumeTo: The number of dollars traded (for the period) for the crypto coin..
-* Close: Price at the end of the trading day.
+* VolumeTo: The number of dollars traded (for the period) for the crypto coin.
+* Close: Price at the end of the time period.
 
 ![](https://github.com/RobertoLF/EC601Project/blob/8635aad7489ba360c166556e692cee72af16ce05/Images/df_example.PNG)
 

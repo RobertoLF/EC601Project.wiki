@@ -15,11 +15,13 @@ The downside to traditional RNNs is only recent information can reliably be used
 
 ### Pros
 * Longer information retention should allow for more accurate predictions, even in large/complex neural networks and datasets.
-* 
+* Information can be added and dropped from memory based on logic gates.
 
 
 ### Cons
-* Naturally, increased complexity and memory causes slower operation.
+* Require a lot of resources, high memory-bandwidth, and time to train. 
+* LSTMS are prone to overfitting data.
+
 
 
 # Data from CryptoCompare API

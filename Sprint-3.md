@@ -8,8 +8,8 @@ Long Short-Term Memory neural networks are a type of recurrent neural network (R
 The downside to traditional RNNs is only recent information can reliably be used to make the next prediction. As the gap between relevant information in the neural network grows, the RNN struggles to connect the information. Long short-term memory neural networks solve this problem! LSTMs are made to remember information for a long time.
 
 
-![](https://github.com/RobertoLF/EC601Project/blob/1f7134c7f7b2eee4d28bc609dcdf27d75de35191/Images/RNNdiagram.PNG)
-![](https://github.com/RobertoLF/EC601Project/blob/1f7134c7f7b2eee4d28bc609dcdf27d75de35191/Images/LSTMdiagram.PNG)
+![](https://github.com/RobertoLF/EC601Project/blob/1cd597ac7abd269dc7e796a9221a36b21c13fbb6/Images/RNNdiagram.PNG)
+![](https://github.com/RobertoLF/EC601Project/blob/1cd597ac7abd269dc7e796a9221a36b21c13fbb6/Images/LSTMdiagram.PNG)
 
 
 

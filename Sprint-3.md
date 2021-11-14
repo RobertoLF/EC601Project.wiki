@@ -14,11 +14,12 @@ The downside to traditional RNNs is only recent information can reliably be used
 
 
 ### Pros
-
+* Longer information retention should allow for more accurate predictions, even in large/complex neural networks and datasets.
+* 
 
 
 ### Cons
-
+* Naturally, increased complexity and memory causes slower operation.
 
 
 # Data from CryptoCompare API

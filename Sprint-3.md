@@ -19,8 +19,10 @@ The downside to traditional RNNs is only recent information can reliably be used
 
 
 ### Cons
-* Require a lot of resources, high memory-bandwidth, and time to train. 
+* Take longer to train.
+* Require more memory to train.
 * LSTMS are prone to overfitting data.
+* Dropout is harder to implement.
 
 
 

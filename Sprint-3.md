@@ -48,12 +48,16 @@ Below is a snapshot of the data output from the cryptoCompare API. The column de
 ### Train and test data
 
 
+![](https://github.com/RobertoLF/EC601Project/blob/d8bfe42b826d84231616a293f54eda459575075b/Images/train_test_split.png)
+
 
 ### Building LSTM Model
 
 
 
 ### Price Prediction Results
+
+![]()
 
 # Sprint 4 Objectives
 * ...

@@ -86,20 +86,10 @@ def build_lstm_model(input_data, output_size, neurons=100, activ_func='linear',
     model.add(LSTM(neurons, input_shape=(input_data.shape[1], input_data.shape[2])))
     model.add(Dropout(dropout))
     model.add(Dense(units=output_size))
-    model.add(Activation(activ_func))
     model.compile(loss=loss, optimizer=optimizer)
     model.summary()
     return model
 ```
-
-Neurons:
-Activation:
-Dropout: During 
-Dense:
-Loss:
-Optimizer:
-
-
 
 ### Price Prediction Results
 
@@ -107,5 +97,9 @@ Optimizer:
 
 Mean Absolute Error = 0.03433
 
+
+
 # Sprint 4 Objectives
-* ...
+* Evaluate the effect of various time frames and number of data points on the model.
+* Implement forecasting to the model to predict future prices that have not occurred yet.
+* Compare the accuracy of the predictions for various cryptocurrencies. Do certain cryptos have better accuracy? If so, why?

@@ -48,14 +48,16 @@ Below is a snapshot of the data output from the cryptoCompare API. The column de
 ### Train and test data
 
 
-`# Train and test splits (80%-20%)
+```
+# Splits dataset into 80% train, 20% test
 def train_test_split(df, test_size=0.2):
     split_row = len(df) - int(test_size * len(df))
     train_data = df.iloc[:split_row]
     test_data = df.iloc[split_row:]
     return train_data, test_data
 
-train, test = train_test_split(df, test_size=0.2)`
+train, test = train_test_split(df, test_size=0.2)
+```
 
 ![](https://github.com/RobertoLF/EC601Project/blob/d8bfe42b826d84231616a293f54eda459575075b/Images/train_test_split.png)
 

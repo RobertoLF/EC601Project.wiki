@@ -45,6 +45,20 @@ Below is a snapshot of the data output from the cryptoCompare API. The column de
 
 # Building Machine Learning Model for Price Prediction
 
+### Libraries Used
+
+```
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from sklearn.metrics import mean_absolute_error
+from keras.models import Sequential
+from keras.layers import Activation, Dense, Dropout, LSTM
+```
+
+Keras is a deep learning API written in Python, running on top of the open-source machine learning platform TensorFlow (developed by Google).
+
+
 ### Train and test data
 
 
@@ -68,7 +82,7 @@ train, test = train_test_split(df, test_size=0.2)
 ```
 def build_lstm_model(input_data, output_size, neurons=100, activ_func='linear',
                      dropout=0.2, loss='mse', optimizer='adam'):
-    model = Sequential()
+    model = Sequential() # Initializes our sequential model
     model.add(LSTM(neurons, input_shape=(input_data.shape[1], input_data.shape[2])))
     model.add(Dropout(dropout))
     model.add(Dense(units=output_size))
@@ -78,6 +92,12 @@ def build_lstm_model(input_data, output_size, neurons=100, activ_func='linear',
     return model
 ```
 
+Neurons:
+Activation:
+Dropout:
+Dense:
+Loss:
+Optimizer:
 
 
 

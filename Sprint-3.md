@@ -40,6 +40,7 @@ Below is a snapshot of the data output from the cryptoCompare API. The column de
 ![](https://github.com/RobertoLF/EC601Project/blob/8635aad7489ba360c166556e692cee72af16ce05/Images/df_example.PNG)
 
 
+![](https://github.com/RobertoLF/EC601Project/blob/37cbe608f51611ab32ca2c9c96d6cc193b0acf43/Images/BTC_past1year.png)
 
 
 # Building Machine Learning Model for Price Prediction

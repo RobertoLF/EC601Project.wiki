@@ -85,5 +85,7 @@ def build_lstm_model(input_data, output_size, neurons=100, activ_func='linear',
 
 ![](https://github.com/RobertoLF/EC601Project/blob/d8bfe42b826d84231616a293f54eda459575075b/Images/test_predictions_actual.png)
 
+Mean Absolute Error = 0.03433
+
 # Sprint 4 Objectives
 * ...

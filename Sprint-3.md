@@ -57,7 +57,7 @@ Below is a snapshot of the data output from the cryptoCompare API. The column de
 
 ### Price Prediction Results
 
-![]()
+![](https://github.com/RobertoLF/EC601Project/blob/d8bfe42b826d84231616a293f54eda459575075b/Images/test_predictions_actual.png)
 
 # Sprint 4 Objectives
 * ...

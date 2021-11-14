@@ -94,7 +94,7 @@ def build_lstm_model(input_data, output_size, neurons=100, activ_func='linear',
 
 Neurons:
 Activation:
-Dropout:
+Dropout: During 
 Dense:
 Loss:
 Optimizer:

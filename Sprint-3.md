@@ -1,3 +1,22 @@
+# Data from CryptoCompare API
+
+Below is a snapshot of the data output from the cryptoCompare API. The column definitions are as follows:
+* Time: Date of recording
+* High: Highest price at which the cryptocurrency traded during time period.
+* Low: Lowest price at which the cryptocurrency traded during time period.
+* Open: Price at the start of the time period.
+* VolumeFrom: The number of crypto coins traded for US dollars.
+* VolumeTo: The number of dollars traded (for the period) for the crypto coin.
+* Close: Price at the end of the time period.
+
+![](https://github.com/RobertoLF/EC601Project/blob/8635aad7489ba360c166556e692cee72af16ce05/Images/df_example.PNG)
+
+
+![](https://github.com/RobertoLF/EC601Project/blob/37cbe608f51611ab32ca2c9c96d6cc193b0acf43/Images/BTC_past1year.png)
+
+
+
+
 # Long Short-Term Memory (LSTM) Neural Network
 ### What is LSTM?
 Long Short-Term Memory neural networks are a type of recurrent neural network (RNN), which are capable of learning long-term dependencies. Unlike traditional feed-forward neural networks which only allow signals to move from input to output, recurrent neural networks introduce feedback loops to the neural networks. This allows information to persist short term in the system and be used to make more complex decisions.
@@ -26,21 +45,6 @@ The downside to traditional RNNs is only recent information can reliably be used
 
 
 
-# Data from CryptoCompare API
-
-Below is a snapshot of the data output from the cryptoCompare API. The column definitions are as follows:
-* Time: Date of recording
-* High: Highest price at which the cryptocurrency traded during time period.
-* Low: Lowest price at which the cryptocurrency traded during time period.
-* Open: Price at the start of the time period.
-* VolumeFrom: The number of crypto coins traded for US dollars.
-* VolumeTo: The number of dollars traded (for the period) for the crypto coin.
-* Close: Price at the end of the time period.
-
-![](https://github.com/RobertoLF/EC601Project/blob/8635aad7489ba360c166556e692cee72af16ce05/Images/df_example.PNG)
-
-
-![](https://github.com/RobertoLF/EC601Project/blob/37cbe608f51611ab32ca2c9c96d6cc193b0acf43/Images/BTC_past1year.png)
 
 
 # Building Machine Learning Model for Price Prediction

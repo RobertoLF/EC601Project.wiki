@@ -8,11 +8,19 @@
 
 AMIM is a value in the range of (-∞,1] with a negative value implying an efficient market, or in other words there is little autocorrelation within the price history time series. 
 
-These preliminary results agree with existing research which found BTC to currently be an efficient market. 
+These results agree with existing research which found BTC to currently be an efficient market. 
 
 # What having the ability to quickly calculate AMIM means for placing automated trades. 
 
-We can now calculate AMIM values for hundreds of cryptocurrencies at once, and create a list of cryptos that could potentially be easier to forecast with ML techniques. 
+We can now evaluate the market efficiency for hundreds of cryptocurrencies at once, and sort for cryptos that could be easier to forecast with ML techniques. 
+
+# Forecasting accuracy metric
+
+To get preliminary data on the forecasting accuracy of the ML model we are using we split up the data set (price history time series) used to calculate market efficiency into a training and test set. We split up the data %80 training and %20 testing. 
+
+Below are the 18-day price forecasts made for the 5 cryptos AMIM was calculated for.
+
+The results don't mean much at this point but will be important so that we can compare the mean average percentage error of forecasts made for inefficient markets vs efficient markets. 
 
 # Mean_Average_Error (MAE) and Mean_Average_Percentage_Error (MAPE)
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_BTC_test_full.png)

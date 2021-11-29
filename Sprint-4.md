@@ -1,4 +1,4 @@
-#Adjusted Market Inefficiency Metric for the top 5 Cryptos by Market Cap 
+# Adjusted Market Inefficiency Metric for the top 5 Cryptos by Market Cap 
 
 * Bitcoin (BTC): -1.240
 * Ethereum (ETH): -0.465
@@ -10,7 +10,7 @@ AMIM is a value in the range of (-∞,1] with a negative value implying an effic
 
 These preliminary results agree with existing research which found BTC to currently be an efficient market. 
 
-#What having the ability to quickly calculate AMIM means for placing automated trades. 
+# What having the ability to quickly calculate AMIM means for placing automated trades. 
 
 We can now calculate AMIM values for hundreds of cryptocurrencies at once, and create a list of cryptos that could potentially be easier to forecast with ML techniques. 
 

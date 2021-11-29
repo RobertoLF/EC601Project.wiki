@@ -1,4 +1,4 @@
-# Adjusted Market Inefficiency Metric for the top 5 Cryptos by Market Cap 
+# Current Adjusted Market Inefficiency Metric for the top 5 Cryptos by Market Cap
 
 * Bitcoin (BTC): -1.240
 * Ethereum (ETH): -0.465

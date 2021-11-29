@@ -14,7 +14,7 @@ These results agree with existing research which found BTC to currently be an ef
 
 We can now evaluate the market efficiency for hundreds of cryptocurrencies at once, and sort for cryptos that could be easier to forecast with ML techniques. 
 
-# Forecasting accuracy metric
+# Forecasting Accuracy Metric
 
 To get preliminary data on the forecasting accuracy of the ML model we are using we split up the data set (price history time series) used to calculate market efficiency into a training and test set. We split up the data %80 training and %20 testing. 
 
@@ -22,7 +22,6 @@ Below are the 18-day price forecasts made for the 5 cryptos AMIM was calculated 
 
 The results don't mean much at this point but will be important so that we can compare the mean average percentage error of forecasts made for inefficient markets vs efficient markets. 
 
-# Mean_Average_Error (MAE) and Mean_Average_Percentage_Error (MAPE)
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_BTC_test_full.png)
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_ETH_test_full.png)
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_BNB_test_full.png)

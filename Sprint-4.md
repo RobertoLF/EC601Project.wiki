@@ -16,7 +16,7 @@ We can now evaluate the market efficiency for hundreds of cryptocurrencies at on
 
 # Forecasting Accuracy Metric
 
-To get preliminary data on the forecasting accuracy of the ML model we are using we split up the data set (price history time series) used to calculate market efficiency into a training and test set. We split up the data %80 training and %20 testing. 
+To get preliminary data on the forecasting accuracy of the predictive model we are using, we split up the data set (price history time series) used to calculate market efficiency into a training and test set. We split up the data %80 training and %20 testing. 
 
 Below are the 18-day price forecasts made for the 5 cryptos AMIM was calculated for.
 

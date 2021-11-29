@@ -16,7 +16,7 @@ We can now evaluate the market efficiency for hundreds of cryptocurrencies at on
 
 # Forecasting Accuracy Metric
 
-To get preliminary data on the forecasting accuracy of the predictive model we are using, we split up the data set (price history time series) used to calculate market efficiency into a training and test set. We split up the data %80 training and %20 testing. 
+To get preliminary data on the forecasting accuracy of the predictive model we are using, we split up the data set (price history time series) used to calculate market efficiency into a training and test set. We split up the data 80% training and 20% testing. 
 
 Below are the 18-day price forecasts made for the 5 cryptos AMIM was calculated for.
 
@@ -27,3 +27,8 @@ The results don't mean much at this point but will be important so that we can c
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_BNB_test_full.png)
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_ADA_test_full.png)
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_SOL_test_full.png)
+
+# Sprint 5 Goals 
+1. Calculate and sort the AMIM of as many cryptos as possible in the search of an inefficient market.
+2. Forecast the price for inefficient markets and compare with efficient market forecasting. 
+3. Begin coming up with a standardized procedure so that we can utilize price forecast information to automatically place trades. 

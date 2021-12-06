@@ -12,7 +12,7 @@ These results agree with existing research which found BTC to currently be an ef
 
 # What having the ability to quickly calculate AMIM means for placing automated trades. 
 
-We can now evaluate the market efficiency for hundreds of cryptocurrencies at once, and sort for cryptos that could be easier to forecast with ML techniques. 
+We can now evaluate the market efficiency for hundreds of cryptocurrencies at once, and sort for cryptos that could be easier to forecast with existing predictive techniques. 
 
 # Forecasting Accuracy Metric
 

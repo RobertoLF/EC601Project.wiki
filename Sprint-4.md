@@ -20,7 +20,7 @@ To get preliminary data on the forecasting accuracy of the predictive model we a
 
 Below are the 18-day price forecasts made for the 5 cryptos AMIM was calculated for.
 
-The below predictions and respective  are examples of how we would quantify the
+The below predictions and respective mean absolute percent errors are examples of how we would quantify the accuracy of automated trades. 
 
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_BTC_test_full.png)
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_ETH_test_full.png)

@@ -20,7 +20,7 @@ To get preliminary data on the forecasting accuracy of the predictive model we a
 
 Below are the 18-day price forecasts made for the 5 cryptos AMIM was calculated for.
 
-The results don't mean much at this point but will be important so that we can compare the mean average percentage error of forecasts made for inefficient markets vs efficient markets. 
+The below predictions and respective  are examples of how we would quantify the
 
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_BTC_test_full.png)
 ![](https://github.com/RobertoLF/EC601Project/blob/dcac92666dc62263305d248b864c5cbe8a861d28/Images/error_ETH_test_full.png)
